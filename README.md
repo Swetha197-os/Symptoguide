@@ -44,6 +44,9 @@ Then type a symptom description (for example
 This app is for learning and portfolio use only.  
 Always consult a qualified doctor for medical advice.
 
+## Website :
+http://localhost:5500
+
 ## Author
 
 Built by **Swetha.R** – creator of SymptoGuide.
