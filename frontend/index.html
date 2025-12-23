@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SymptoGuide – Symptom Interpreter</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Baloo+2:wght@500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-wrapper">
+    <header class="app-header">
+      <div class="logo-mark"></div>
+      <div>
+        <h1>SymptoGuide</h1>
+        <p class="tagline">Free‑text symptom interpreter for educational use only.</p>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <section class="input-card glass">
+        <h2>Describe your symptoms</h2>
+        <p class="hint">
+          Example: “I have high fever, body pain and chills since yesterday” or
+          “stomach burning and bloating after food”.
+        </p>
+        <textarea
+          id="symptomInput"
+          rows="5"
+          placeholder="Type what you are feeling in your own words..."
+        ></textarea>
+        <div class="actions-row">
+          <button id="analyzeBtn">🔍 Analyze Symptoms</button>
+          <span class="shortcut">Ctrl + Enter to analyze</span>
+        </div>
+        <p class="disclaimer">
+          This tool does not provide a diagnosis or treatment plan. It only highlights commonly
+          associated condition groups and general wellness guidance. Always consult a qualified
+          doctor for medical advice.
+        </p>
+      </section>
+
+      <section id="results" class="results glass hidden">
+        <div class="card">
+          <h3>Possible condition groups</h3>
+          <div id="conditions"></div>
+        </div>
+
+        <div class="card">
+          <h3>General guidance</h3>
+          <div id="guidance"></div>
+        </div>
+
+        <div class="card">
+          <h3>Doctor advice & safety</h3>
+          <div id="safety"></div>
+        </div>
+      </section>
+
+      <section class="history-card glass">
+        <h3>Recent checks (this browser)</h3>
+        <div id="history" class="history-body">
+          <p class="history-empty">No checks yet. Your last few analyses will appear here.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>
+        SymptoGuide is a student project and not a medical device. If symptoms are severe,
+        sudden or worrying, seek immediate medical care.
+      </p>
+      <p class="author-line">
+        Built by <span class="author-name">Swetha.R</span> · Founder & Creator
+      </p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
