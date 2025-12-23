@@ -24,7 +24,7 @@ SymptoGuide is a full‑stack web app that turns natural‑language symptom desc
 
 ### Backend
 
-cd backend
+cd C:\Symptoguide\backend
 npm install
 node server.js
 
@@ -32,6 +32,9 @@ node server.js
 Backend: `http://localhost:5000` (test: `/api/health`).
 
 ### Frontend
+
+cd C:\Symptoguide\frontend
+python -m http.server 5500
 
 Open `frontend/index.html` in your browser  
 (or use the Live Server extension in VS Code).
